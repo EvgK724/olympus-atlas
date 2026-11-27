@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102634">
+  <meta name="description" content="Олимпийцы и титаны. Двуязычный атлас имён и родственных связей в древнегреческих мифах с озвучкой и повторением.">
+  <link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css"><title>Олимп · Олимпийцы и титаны</title>
+  <script defer src="myth.js"></script><script defer src="voices.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="mast"><div class="bar">
+  <a class="brand" href="#atlas" aria-label="Олимп — атлас"><img src="icon-180.png" alt="" width="43" height="43"><span>Олимп</span></a>
+  <nav aria-label="Разделы"><a id="nav-atlas" href="#atlas" aria-current="page">Атлас</a><a id="nav-family" href="#family/zeus">Родословная</a><a id="nav-practice" href="#practice">Повторение</a></nav>
+  <button class="font-button" id="size" type="button" aria-label="Крупный шрифт" aria-pressed="false">Аа</button>
+</div></header>
+<main id="content" tabindex="-1">
+<section id="atlas" aria-labelledby="atlas-title">
+  <div class="hero">
+    <div class="hero-copy"><p class="kicker">Атлас древней Греции</p>
+      <h1 tabindex="-1" id="atlas-title">Олимпийцы<br><i>и титаны</i></h1>
+      <p class="hero-sub">Зевс — сын титанов Кроноса и Реи. Проследите историю его семьи через три поколения.</p>
+      <a class="hero-link" href="#family/zeus">Начать с Зевса <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="catalog">
+    <div class="catalog-head"><h2>Персонажи</h2><label class="search"><span class="search-mark" aria-hidden="true"></span><input id="search" type="search" placeholder="Имя по-русски или по-английски" aria-label="Найти персонажа по русскому или английскому имени" autocomplete="off"></label></div>
+    <div class="filter-row"><div id="groups" class="pills" role="group" aria-label="Группа персонажей"></div><span class="result-count" id="count" role="status"></span></div>
+    <div id="list" class="roster"></div>
+  </div>
+</section>
+<section id="family" hidden aria-labelledby="family-title">
+  <div class="section-top"><div><p class="kicker">Семейные связи</p><h1 id="family-title" tabindex="-1">Родословная</h1></div>
+    <label class="person-select">Персонаж <select id="person-select" aria-label="Выбрать персонажа"></select></label>
+  </div>
+  <button id="return-link" class="return-link" type="button" hidden></button>
+  <div class="family-layout"><div id="profile"></div><aside id="paths" aria-label="Линии родства"></aside></div>
+</section>
+<section id="practice" hidden aria-labelledby="practice-title">
+  <div class="section-top"><div><p class="kicker">Имена и связи</p><h1 id="practice-title" tabindex="-1">Повторение</h1></div></div>
+  <div class="practice-wrap"><div class="pills" id="modes" role="group" aria-label="Что вспомнить"></div><div id="card" class="recall"></div><p id="recall-note" class="muted small"></p></div>
+</section>
+<noscript>Для работы атласа включите JavaScript в браузере.</noscript>
+</main>
+<footer><div class="footer-inner"><details id="references"><summary>Источники и версии мифов</summary><div id="source-text"></div></details>
+<span id="offline" role="status">Загрузка офлайн-версии…</span></div></footer>
+<div class="toast" id="toast" role="status" hidden></div>
+</body></html>
