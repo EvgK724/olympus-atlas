@@ -86,6 +86,8 @@ footer details{max-width:42rem}summary{min-height:44px;padding:.6rem 0;color:var
 }
 @media(max-width:540px){.roster{grid-template-columns:minmax(0,1fr);gap:7px}.entry-link{min-height:58px;gap:.8rem}.entry{padding:.28rem .6rem}.entry .en{display:inline;font-size:1.04rem}.entry-name{display:inline;margin-right:.5em}.hero-copy{max-width:85%}.pills button{padding-inline:.7rem}.name-line .seal{width:50px;height:50px}.hero{background-position:68% center}}
 @media(max-width:365px){nav a{font-size:.84rem}.hero-copy{padding:15px;max-width:91%}.hero h1{font-size:2.5rem}.hero-sub{max-width:22ch}.section-top .person-select{flex-wrap:wrap}.pills{gap:4px}}
-@media(max-width:480px){:root.large nav{grid-template-columns:repeat(auto-fit,minmax(7.5rem,1fr))}:root.large .hero{min-height:330px}:root.large .entry-name,:root.large .entry .en{display:block}}
+@media(max-width:480px){:root.large nav{display:flex;justify-content:space-between}:root.large nav a{flex:1 1 auto;padding-inline:1px}:root.large .hero{min-height:330px}:root.large .entry-name,:root.large .entry .en{display:block}}
 .more-kin>.relation+.relation,.more-kin>details+.relation{margin-top:.75rem}.rel-details{margin:.55rem 0}.rel-details summary{font-size:.91rem}.kin-map h3,.more-kin h3{font-family:var(--sans)}
 .return-link{display:inline-flex;align-items:center;background:transparent;color:var(--cool);border:0;padding:.25rem .45rem;margin:-.7rem 0 .5rem;text-decoration:underline;text-underline-offset:4px}
+
+@media(max-width:365px){:root.large .hero-copy{width:100%;max-width:100%;padding-inline:14px}:root.large .hero h1{font-size:2.27rem}:root.large .hero-sub{max-width:20ch}:root.large .hero:before{background:linear-gradient(90deg,rgba(12,23,29,.92),rgba(12,23,29,.58) 65%,rgba(12,23,29,.15))}}
