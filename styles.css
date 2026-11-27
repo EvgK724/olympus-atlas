@@ -47,6 +47,7 @@ main{padding-top:clamp(16px,2.8vw,33px);padding-bottom:2.5rem;min-height:70vh}
 .empty{grid-column:1/-1;padding:1rem;background:var(--panel);border-radius:10px}.empty button{margin:.65rem 0 0}
 .section-top{align-items:flex-end;margin:.4rem 0 1.4rem}.section-top h1{margin-top:.3rem}.person-select{display:flex;align-items:center;gap:.6rem;color:var(--muted);font-size:.93rem}
 select{min-width:0;max-width:100%;min-height:44px;padding:.45rem .55rem;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px}
+#person-select { height: 44px; }
 .family-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,.9fr);align-items:start;gap:clamp(14px,2vw,24px)}
 .profile,.recall,.side-box{background:var(--panel);border:1px solid var(--line);border-radius:14px}
 .profile{padding:clamp(16px,3vw,32px)}.name-line{display:flex;align-items:center;gap:.85rem;flex-wrap:wrap}
